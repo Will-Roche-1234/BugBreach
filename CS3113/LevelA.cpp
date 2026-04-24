@@ -143,7 +143,7 @@ void LevelA::render()
     renderHacker(mGameState);
 
     // hud config tweaks which shared labels show up in this level
-    const HUDRenderConfig hudConfig = { true, false, true, nullptr, 0, 0 };
+    const HUDRenderConfig hudConfig = { true, true, true, nullptr, 0, 0 };
     renderHUD(mGameState, TOTAL_WAVES, mWaveState, mWaveStateTimer, mAwaitingWaveStart, hudConfig);
     if (mWaveState == HACKER_PHASE)
         renderCenteredText("! HACKER INCOMING !", SCREEN_HEIGHT / 2 - 48, 96, RED);
